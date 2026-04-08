@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vegetable App</title>
+</head>
+<body>
+    <h1>Vegetable List</h1>
+
+    <a href="/add">Add Vegetable</a>
+
+    <ul>
+        {% for veg in vegetables %}
+            <li>{{ veg["name"] }} - {{ veg["quantity"] }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
